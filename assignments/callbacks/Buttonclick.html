@@ -8,15 +8,15 @@
   <p id="message">Waiting...</p>
 
   <script>
-    // Select elements
+    
     const button = document.getElementById("btn1");
     const message = document.getElementById("message");
 
-    // Add click event
+    
     button.addEventListener("click", function() {
       message.textContent = "Button clicked!";
 
-      // After 2 seconds, change message again
+    
       setTimeout(function() {
         message.textContent = "Thanks for clicking!";
       }, 2000);
